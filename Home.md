@@ -58,7 +58,6 @@ Stop robot movement - movement initiated by moveTo, moveVel and moveAlongPath me
 int main() {
         rapp::robot::navigation nav;
         bool status;
-	sleep(5);
 	nav.moveStop();
         
         return 0;
