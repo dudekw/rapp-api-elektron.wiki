@@ -133,7 +133,6 @@ Move robot along the given path. It moves with standard velocity, untill the end
 #include <iostream>
 #include <unistd.h>
 int main() {
-+
         rapp::robot::navigation nav;
 	rapp::object::pose_stamped pose_start;
 	rapp::object::pose_stamped pose_mid;
