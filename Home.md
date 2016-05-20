@@ -194,7 +194,7 @@ int main() {
         rapp::robot::navigation nav;
         rapp::object::pose pose;
         bool status;
-        ststus = nav.setGlobalPose(pose);
+        status = nav.setGlobalPose(pose);
         return 0;
 }
 ```
