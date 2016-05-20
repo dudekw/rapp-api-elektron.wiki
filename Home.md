@@ -204,7 +204,7 @@ int main() {
 ####Description:
 returns homogeneous transformation matrix of given chain in the given space.
 * std::string chainName - Name of the item. 
-     * Could be: any joint().
+     * Could be: any [joint](https://raw.githubusercontent.com/dudekw/elektron/master/wiki/pics/ELEKTRON_frames.png).
 * int space - desired space.
      * space: Task frame {ROBOT_FRAME = 0, MAP_FRAME = 1}
 * std::vector<std::vector<float>> @return - homogeneous transformation matrix of given item in the given space
