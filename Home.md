@@ -28,7 +28,8 @@ initiate move with the specified linear velocities in x axis direction and angul
 * float x - velocity along robot X axis.
 * float theta - velocity around robot Z axis.
 * bool @return - call status (false - Failed, true - Success)
-**this is NOT a BLOCKING CALL**.
+
+**this is a BLOCKING CALL**.
 
 ####Example Rapp:
 
@@ -47,7 +48,7 @@ int main() {
 Stop robot movement - movement initiated by moveTo, moveVel and moveAlongPath methods.
 * bool @return call status (false - Failed, true - Success)
 
-**this is NOT a BLOCKING CALL.**
+**this is a BLOCKING CALL.**
 
 ####Example Rapp:
 
@@ -181,6 +182,7 @@ int main() {
 ####Description:
 sets new robot pose in the global frame. Usually is used to set new robots pose that was estimated by one of global localization methods (e.g. QR-localization).
 * rapp::object::pose rapp_pose - pose to set.
+
 **this is a BLOCKING CALL**
 
 ####Example Rapp:
@@ -206,6 +208,7 @@ returns homogeneous transformation matrix of given chain in the given space.
 * int space - desired space.
      * space: Task frame {ROBOT_FRAME = 0, MAP_FRAME = 1}
 * std::vector<std::vector<float>> @return - homogeneous transformation matrix of given item in the given space
+
 **this is a BLOCKING CALL**
 
 ####Example Rapp:
