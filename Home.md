@@ -215,11 +215,12 @@ returns homogeneous transformation matrix of given chain in the given space.
 #include <rapp-robots-api/navigation/navigation.hpp>
 #include <iostream>
 #include <unistd.h>
+#include <vector>
 int main() {
         rapp::robot::navigation nav;
 
-        bool status;
-        ststus = nav.getTransform("rgb_head_1", 0);
+        std::vector<std::vector<float>>  transform;
+        transform = nav.getTransform("rgb_head_1", 0);
         return 0;
 }
 ```
