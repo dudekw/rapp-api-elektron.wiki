@@ -1,5 +1,17 @@
+## List of contents
+1. [move_to](https://github.com/dudekw/rapp-api-elektron/wiki/#move_to)
+2. [move_vel](https://github.com/dudekw/rapp-api-elektron/wiki/#move_vel)
+3. [move_stop](https://github.com/dudekw/rapp-api-elektron/wiki/#move_stop)
+4. [move_joint](https://github.com/dudekw/rapp-api-elektron/wiki/#move_joint)
+5. [look_at_point](https://github.com/dudekw/rapp-api-elektron/wiki/#look_at_point)
+6. [move_along_path](https://github.com/dudekw/rapp-api-elektron/wiki/#move_along_path)
+7. [get_global_pose](https://github.com/dudekw/rapp-api-elektron/wiki/#get_global_pose)
+8. [set_global_pose](https://github.com/dudekw/rapp-api-elektron/wiki/#set_global_pose)
+9. [get_transform](https://github.com/dudekw/rapp-api-elektron/wiki/#get_transform)
+10. [capture_image](https://github.com/dudekw/rapp-api-elektron/wiki/#capture_image)
+
 ## Navigation
-###moveTo:
+###move_to:
 ####Description:
 initiate move to specified point given by (x,y,theta) coordinates, with respect to current Elektron coordination frame.
 
@@ -22,7 +34,7 @@ int main() {
         return 0;
 }
 ```
-###moveVel:
+###move_vel:
 ####Description:
 initiate move with the specified linear velocities in x axis direction and angular velocity theta.
 * float x - velocity along robot X axis.
@@ -43,7 +55,7 @@ int main() {
         return 0;
 }
 ```
-###moveStop:
+###move_stop:
 ####Description:
 Stop robot movement - movement initiated by moveTo, moveVel and moveAlongPath methods.
 * bool @return call status (false - Failed, true - Success)
@@ -63,7 +75,7 @@ int main() {
         return 0;
 }
 ```
-###moveJoint:
+###move_joint:
 ####Description:
 Move given joints to specified angle.
 * std::vector<std::string> joint - joints/chain names that are being requested to move.
@@ -94,7 +106,7 @@ int main() {
 	return 0;
 }
 ```
-###lookAtPoint:
+###look_at_point:
 ####Description:
 Move robot to point it's main camera to a given point (x,y,z).
 * float x - X coordination of the point in the global frame.
@@ -116,7 +128,7 @@ int main() {
         return 0;
 }
 ```
-###moveAlongPath:
+###move_along_path:
 ####Description:
 Move robot along the given path. It moves with standard velocity, untill the end is reached or any obstacle was met.
 * std::vector<rapp::object::pose_stamped> poses - vector of poses that specifies the desired path.
@@ -155,7 +167,7 @@ int main() {
         return 0;
 }
 ```
-###getRobotPose:
+###get_global_pose:
 ####Description:
 returns robot pose given in the global frame.
 * rapp::object::pose_stamped @return  - current robot pose in the global frame.
@@ -176,7 +188,7 @@ int main() {
         return 0;
 }
 ```
-###setGlobalPose:
+###set_global_pose:
 ####Description:
 sets new robot pose in the global frame. Usually is used to set new robots pose that was estimated by one of global localization methods (e.g. QR-localization).
 * rapp::object::pose rapp_pose - pose to set.
@@ -198,7 +210,7 @@ int main() {
         return 0;
 }
 ```
-###getTransform:
+###get_transform:
 ####Description:
 returns homogeneous transformation matrix of given chain in the given space.
 * std::string chainName - Name of the item. 
