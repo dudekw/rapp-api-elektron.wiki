@@ -4,3 +4,5 @@
  * [Elektron joints](https://github.com/dudekw/elektron/wiki/Elektron-joints)
  * [ROS interfaces](https://github.com/dudekw/elektron/wiki/ROS-interfaces)
 2. [RAPP API methods](https://github.com/dudekw/rapp-api-elektron/wiki)
+3. [Gazebo simulation](https://github.com/dudekw/elektron-simulation/wiki)
+4. [Real effectors](https://github.com/dudekw/elektron-real-effectors/wiki)
