@@ -30,7 +30,7 @@ initiate move to specified point given by (x,y,theta) coordinates, with respect 
 int main() {
         rapp::robot::navigation nav;
         bool status;
-        status = nav.moveTo(1, 0, 0);
+        status = nav.move_to(1, 0, 0);
         return 0;
 }
 ```
@@ -51,13 +51,13 @@ initiate move with the specified linear velocities in x axis direction and angul
 int main() {
         rapp::robot::navigation nav;
         bool status;
-        status = nav.moveVel(1, 0);
+        status = nav.move_vel(1, 0);
         return 0;
 }
 ```
 ###move_stop:
 ####Description:
-Stop robot movement - movement initiated by moveTo, moveVel and moveAlongPath methods.
+Stop robot movement - movement initiated by move_to, move_vel and move_along_path methods.
 * bool @return call status (false - Failed, true - Success)
 
 **this is a BLOCKING CALL.**
@@ -70,7 +70,7 @@ Stop robot movement - movement initiated by moveTo, moveVel and moveAlongPath me
 int main() {
         rapp::robot::navigation nav;
         bool status;
-	nav.moveStop();
+	nav.move_stop();
         
         return 0;
 }
@@ -102,7 +102,7 @@ int main() {
 	joint_names.push_back("head_yaw");
 	joint_angles.push_back(1.57); // turn head in yaw to 1.57 rad orientation
 
-	nav.moveJoint(joint_names, joint_angles);
+	nav.move_joint(joint_names, joint_angles);
 	return 0;
 }
 ```
@@ -124,7 +124,7 @@ Move robot to point it's main camera to a given point (x,y,z).
 int main() {
         rapp::robot::navigation nav;
         bool status;
-        status = nav.lookAtPoint(1,1,1);
+        status = nav.look_at_point(1,1,1);
         return 0;
 }
 ```
@@ -163,7 +163,7 @@ int main() {
 	pose_goal.pose.position.y = 0;
 	poses_list.push_back(pose_goal);
 	// move robot via combined path
-	nav.moveAlongPath(poses_list);
+	nav.move_along_path(poses_list);
         return 0;
 }
 ```
@@ -184,7 +184,7 @@ returns robot pose given in the global frame.
 int main() {
         rapp::robot::navigation nav;
         rapp::object::pose_stamped pose;
-        pose = nav.getRobotPose();
+        pose = nav.get_global_pose();
         return 0;
 }
 ```
@@ -206,7 +206,7 @@ int main() {
         rapp::robot::navigation nav;
         rapp::object::pose pose;
         bool status;
-        status = nav.setGlobalPose(pose);
+        status = nav.set_global_pose(pose);
         return 0;
 }
 ```
@@ -232,7 +232,7 @@ int main() {
         rapp::robot::navigation nav;
 
         std::vector<std::vector<float>>  transform;
-        transform = nav.getTransform("rgb_head_1", 0);
+        transform = nav.get_transform("rgb_head_1", 0);
         return 0;
 }
 ```
